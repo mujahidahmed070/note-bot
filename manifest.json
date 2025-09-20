@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Note Bot",
+  "version": "1.0",
+  "description": "Select text on any page and save notes easily with great UX.",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+  "default_icon": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "default_title": "Note Bot"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
